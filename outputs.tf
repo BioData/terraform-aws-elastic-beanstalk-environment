@@ -9,7 +9,7 @@ output "name" {
 }
 
 output "elb_zone_id" {
-  value       = var.alb_zone_id[data.aws_region.current.name]
+  value       = var.alb_zone_id[data.aws_region.current.region]
   description = "ELB zone ID"
 }
 
